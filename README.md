@@ -1,5 +1,6 @@
 # Tudor's custom bash setup
-<img width="1105" height="457" alt="image" src="https://github.com/user-attachments/assets/46b7fcc1-915e-4f35-9443-8a1fddb07a4c" />
+
+![Preview](assets/preview.gif)
 
 **Note** : You need to set your distro logo in the `source` section of the `.config/fastfetch/config.jsonc` file. (eg. for Debian : `"source": "debian_small",...`)
 
